@@ -7,6 +7,10 @@ Professional portfolio and landing page for RS Studio.
 A professional portfolio website focused on presenting web development,
 design and digital projects.
 
+## Visual identity
+
+See the official [RS Studio brand guidelines](docs/brand/brand-guidelines.md).
+
 ## Technologies
 
 - HTML5

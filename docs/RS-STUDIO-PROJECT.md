@@ -1,7 +1,7 @@
 # RS Studio — Project Context
 
 > Documento oficial de contexto e referência do projeto da landing page da RS Studio.
-> Última atualização: 06/11/2026
+> Contexto original de 06/11/2026. A referência visual vigente é o [guia de identidade visual v2.0](brand/brand-guidelines.md). Os planos e registos de implementação abaixo documentam as fases do projeto.
 
 ---
 

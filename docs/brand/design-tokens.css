@@ -1,0 +1,17 @@
+/* RS Studio — tokens extraídos de src/style.css, 16/12/2026 */
+:root {
+  --rs-ice: #D4F0FC;
+  --rs-sky: #88D6FA;
+  --rs-electric: #02A9F7;
+  --rs-blue: #284969;
+  --rs-deep: #010E26;
+  --rs-space-1: 4px;
+  --rs-space-2: 8px;
+  --rs-space-3: 12px;
+  --rs-space-4: 16px;
+  --rs-space-6: 24px;
+  --rs-space-8: 32px;
+  --rs-space-12: 48px;
+  --rs-space-16: 64px;
+  --rs-space-24: 96px;
+}
